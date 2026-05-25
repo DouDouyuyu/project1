@@ -41,7 +41,8 @@
 
 ## 系统框架图
 
-![image-20260525093004764](C:\Users\81955\AppData\Roaming\Typora\typora-user-images\image-20260525093004764.png)
+<img width="1515" height="694" alt="7357cecc234848468af5b7ec45fe7cec" src="https://github.com/user-attachments/assets/69b27ecd-17d8-463f-80e5-7ab9f8639b9c" />
+
 
 ## 运行环境与依赖
 
@@ -79,9 +80,12 @@ pip install fastapi uvicorn pymysql langchain chromadb jieba matplotlib requests
 
 ## 项目截图
 
-![图片1](D:\learning\model\shiyan\3\3\图片1.png)
+<img width="1920" height="1017" alt="图片1" src="https://github.com/user-attachments/assets/5fec5fa3-dab7-4c7f-8146-25167440f022" />
 
-![lQLPKHjaf7xz0c3NA7_NB4CwMBoq-Mgcu1cJ1foesAe2AA_1920_959](D:\learning\model\shiyan\3\3\lQLPKHjaf7xz0c3NA7_NB4CwMBoq-Mgcu1cJ1foesAe2AA_1920_959.png)
+
+<img width="1920" height="959" alt="lQLPKHjaf7xz0c3NA7_NB4CwMBoq-Mgcu1cJ1foesAe2AA_1920_959" src="https://github.com/user-attachments/assets/9f1b7c1a-5a37-4bfa-bb5c-71ca341e695f" />
+
+
 
 ## 项目亮点
 
